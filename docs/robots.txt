@@ -1,0 +1,28 @@
+# robots.txt for https://oppidi.github.io/
+# Root static directory: /docs
+
+User-agent: *
+Allow: /
+
+# Generative Engine Optimization (GEO) - AI Search & LLM Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemaps
+Sitemap: https://oppidi.github.io/sitemap.xml
+Sitemap: https://oppidi.github.io/DNS-Worker/sitemap.xml

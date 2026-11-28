@@ -1,0 +1,15 @@
+# oppidi.github.io
+
+> Official GitHub Pages hub for oppidi's open-source projects and technical documentation.
+
+## Projects & Documentation
+
+- [DNS-Worker](https://oppidi.github.io/DNS-Worker/): Documentation and project site for DNS-Worker.
+  - [DNS-Worker Sitemap](https://oppidi.github.io/DNS-Worker/sitemap.xml)
+  - [DNS-Worker Robots](https://oppidi.github.io/DNS-Worker/robots.txt)
+
+## Site Metadata
+
+- Root Sitemap: https://oppidi.github.io/sitemap.xml
+- Robots Policy: https://oppidi.github.io/robots.txt
+- GitHub Profile: https://github.com/oppidi
