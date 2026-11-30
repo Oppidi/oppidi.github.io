@@ -9,6 +9,8 @@
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="D7Ee7_0zFjgdJO5hpt1iqQp3zSxswxoU9nx-tnJQD88" />
   <link rel="canonical" href="https://oppidi.github.io/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0F172A">
 
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website">
@@ -16,11 +18,13 @@
   <meta property="og:title" content="oppidi.github.io — Projects &amp; Documentation">
   <meta property="og:description" content="Official GitHub Pages hub for oppidi's open-source projects and technical documentation, including DNS-Worker.">
   <meta property="og:url" content="https://oppidi.github.io/">
+  <meta property="og:image" content="https://oppidi.github.io/assets/og-image.webp">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="oppidi.github.io — Projects &amp; Documentation">
   <meta name="twitter:description" content="Official GitHub Pages hub for oppidi's open-source projects and technical documentation, including DNS-Worker.">
+  <meta name="twitter:image" content="https://oppidi.github.io/assets/og-image.webp">
 
   <!-- Structured Data (GEO & SEO) -->
   <script type="application/ld+json">
@@ -51,9 +55,41 @@
     var target = "/DNS-Worker/" + window.location.search + window.location.hash;
     window.location.replace(target);
   </script>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #0F172A;
+      color: #F8FAFC;
+      text-align: center;
+    }
+    main {
+      padding: 2rem;
+    }
+    .logo {
+      display: block;
+      margin: 0 auto 1rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.5rem;
+    }
+    p {
+      margin: 0;
+      color: #94A3B8;
+    }
+    a {
+      color: #38BDF8;
+    }
+  </style>
 </head>
 <body>
   <main>
+    <img class="logo" src="/assets/favicon.svg" alt="oppidi.github.io logo" width="64" height="64">
     <h1>oppidi.github.io</h1>
     <p>Redirecting to <a href="/DNS-Worker/">DNS-Worker Documentation</a>...</p>
   </main>
